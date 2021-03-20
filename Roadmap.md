@@ -2,19 +2,20 @@ This is an indicative list of features that might be added to Prance in the futu
 ### In next release
 - parser correctness checks
 - early return from function
+- scan from terminal input
 ### Soon
 - mutable strings (or at least string interpolation)
 - arrays
-- scan from terminal input
 - protocol default implementations
 - bool type
+- Primitive type conversions
 ### Later
 - dictionaries
 - tests (of the compiler)
 - arc and weak references
 - multi-protocol implementations
 - enums
-- protocol conformance for primatives
+- protocol conformance for primitives
 - protocol properties
 - custom operators
 ### Eventually
