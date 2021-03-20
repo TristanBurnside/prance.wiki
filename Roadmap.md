@@ -3,10 +3,10 @@ This is an indicative list of features that might be added to Prance in the futu
 - parser correctness checks
 - early return from function
 - scan from terminal input
+- protocol default implementations
 ### Soon
 - mutable strings (or at least string interpolation)
 - arrays
-- protocol default implementations
 - bool type
 - Primitive type conversions
 ### Later
